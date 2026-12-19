@@ -24,12 +24,11 @@ export default function Hero() {
       >
         <Image
           src={site.portrait}
-          unoptimized
           alt={site.portraitAlt}
           fill
           priority
           sizes="96px"
-          className="object-cover"
+          className="scale-[1.5] object-cover object-[50%_25%]"
         />
       </div>
 

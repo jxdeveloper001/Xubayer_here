@@ -18,10 +18,9 @@ export const site = {
   description:
     "Explore the personal portfolio of Xubayer Ahmed — a self-taught Full-Stack Web Developer building modern, responsive, and scalable web applications with React.js, Next.js, TypeScript and Node.js.",
   url: "https://xubayer-here.vercel.app",
-  /** His real GitHub avatar (github.com/devxubs) — replace with a portrait
-   *  photograph when one is supplied. Never use stock/AI imagery of a person. */
-  portrait: "https://avatars.githubusercontent.com/u/127086059?v=4",
-  portraitAlt: "Xubayer Ahmed — GitHub avatar",
+  /** Xubayer Ahmed's real profile photograph, supplied by the owner. */
+  portrait: "/profile.jpg",
+  portraitAlt: "Xubayer Ahmed — Full-Stack Web Developer",
 } as const;
 
 export const socials = {

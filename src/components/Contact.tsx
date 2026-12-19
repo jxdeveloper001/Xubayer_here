@@ -22,7 +22,7 @@ export default function Contact() {
           <div className="mt-7 rounded-[20px] bg-card p-6 shadow-[inset_0_3px_0_0_#fff]">
             <div className="flex flex-wrap items-center gap-4">
               <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full bg-white">
-                <Image src={site.portrait} unoptimized alt={site.portraitAlt} fill sizes="64px" className="object-cover" />
+                <Image src={site.portrait} alt={site.portraitAlt} fill sizes="64px" className="scale-[1.5] object-cover object-[50%_25%]" />
               </span>
               <div className="min-w-0">
                 <p className="text-[1.05rem] font-bold leading-tight tracking-tight text-ink">

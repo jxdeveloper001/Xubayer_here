@@ -24,7 +24,7 @@ export default function About() {
         <div className="relative mx-auto mt-10 h-[300px] max-w-[430px]">
           <figure className="absolute left-0 top-10 w-[190px] -rotate-6 border border-line bg-white p-2 pb-3 shadow-[0_18px_36px_-16px_rgba(0,0,0,0.35)]">
             <span className="relative block aspect-square overflow-hidden bg-card">
-              <Image src={site.portrait} unoptimized alt={site.portraitAlt} fill sizes="190px" className="object-cover" />
+              <Image src={site.portrait} alt={site.portraitAlt} fill sizes="190px" className="object-cover object-[50%_30%]" />
             </span>
             <figcaption className="pt-2 text-center font-hand text-[0.95rem] text-ink">
               Xubayer Ahmed
