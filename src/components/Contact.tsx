@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import Reveal from "./Reveal";
-import { FacebookIcon, GithubIcon } from "./icons";
+import { FacebookIcon, GithubIcon, WhatsAppIcon } from "./icons";
 import { site, socials } from "@/data/site";
 
-/** Contact — Facebook and GitHub. No email or phone was supplied, so
- *  none is invented, and no form pretends to send a message nowhere. */
+/** Contact — GitHub, Facebook and WhatsApp, as supplied by the owner.
+ *  No email was supplied, so none is invented. */
 export default function Contact() {
   return (
     <section id="contact" className="border-t border-line px-6 py-14 sm:px-10">
@@ -14,7 +14,7 @@ export default function Contact() {
           <h2 className="text-[1.4rem] font-bold tracking-tight text-ink">Get in touch</h2>
           <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
             Have a project in mind, or just want to say hello? Find my work and
-            connect with me on GitHub or Facebook.
+            connect with me on GitHub, Facebook or WhatsApp.
           </p>
         </Reveal>
 
@@ -55,6 +55,16 @@ export default function Contact() {
             >
               <FacebookIcon className="h-[1.05rem] w-[1.05rem]" />
               Facebook
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+            <a
+              href={socials.whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-line bg-white py-3.5 text-[0.95rem] font-semibold text-ink transition-transform hover:-translate-y-0.5"
+            >
+              <WhatsAppIcon className="h-[1.05rem] w-[1.05rem]" />
+              WhatsApp · {socials.whatsapp}
               <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>

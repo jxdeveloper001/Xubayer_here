@@ -29,6 +29,9 @@ export const socials = {
   /** GitHub — jxdeveloper001, as supplied by the owner. */
   github: "https://github.com/jxdeveloper001",
   githubHandle: "jxdeveloper001",
+  /** WhatsApp number, supplied by the owner. */
+  whatsapp: "+880 1325-584606",
+  whatsappLink: "https://wa.me/8801325584606",
 } as const;
 
 export const about = [
