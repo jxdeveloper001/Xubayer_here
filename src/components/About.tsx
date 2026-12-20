@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { Code2 } from "lucide-react";
 import Reveal from "./Reveal";
 import { about, site } from "@/data/site";
 
@@ -31,17 +30,10 @@ export default function About() {
             </figcaption>
           </figure>
           <figure className="absolute right-0 top-0 w-[190px] rotate-3 border border-line bg-white p-2 pb-3 shadow-[0_18px_36px_-16px_rgba(0,0,0,0.35)]">
-            {/* No second photograph was supplied, so this polaroid holds a
-                clean code monogram instead of a fake photo. */}
-            <span className="relative flex aspect-square flex-col items-center justify-center gap-3 overflow-hidden bg-ink text-white">
-              <span className="flex h-14 w-14 items-center justify-center rounded-[16px] bg-white/10">
-                <Code2 className="h-8 w-8" strokeWidth={2.2} />
-              </span>
-              <span className="px-4 text-center text-[0.82rem] font-semibold leading-snug tracking-tight">
-                React · Next.js
-                <br />
-                TypeScript · Node.js
-              </span>
+            {/* Full Stack Developer graphic supplied by the owner, centre-cropped
+                square so the whole icon circle shows in the polaroid. */}
+            <span className="relative block aspect-square overflow-hidden bg-card">
+              <Image src="/full-stack.jpg" alt="Full Stack Developer — HTML5, CSS3, JavaScript, React and database technologies" fill sizes="190px" className="object-cover" />
             </span>
             <figcaption className="pt-2 text-center font-hand text-[0.95rem] text-ink">
               Full-Stack Developer
