@@ -1,11 +1,10 @@
 "use client";
 
 import { Home } from "lucide-react";
-import { GithubIcon } from "./icons";
+import { FacebookIcon, GithubIcon } from "./icons";
 import { socials } from "@/data/site";
 
-/** Floating pill navigation — home icon, GitHub, Get in Touch.
- *  GitHub is the only social link supplied, so it is the only one shown. */
+/** Floating pill navigation — home icon, Facebook, GitHub, Get in Touch. */
 export default function Navbar() {
   return (
     <div className="sticky top-4 z-50 flex justify-center px-4 pt-4">
@@ -21,6 +20,15 @@ export default function Navbar() {
           <Home className="h-[1.1rem] w-[1.1rem]" />
         </a>
         <span aria-hidden="true" className="mx-1 h-6 w-px bg-line" />
+        <a
+          href={socials.facebook}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Xubayer Ahmed on Facebook"
+          className="flex h-10 w-10 items-center justify-center rounded-full text-ink transition-colors hover:bg-card"
+        >
+          <FacebookIcon className="h-[1.05rem] w-[1.05rem]" />
+        </a>
         <a
           href={socials.github}
           target="_blank"

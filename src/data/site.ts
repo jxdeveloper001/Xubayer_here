@@ -24,9 +24,11 @@ export const site = {
 } as const;
 
 export const socials = {
-  /** The only contact / social link supplied. */
-  github: "https://github.com/devxubs",
-  githubHandle: "devxubs",
+  /** Facebook profile, supplied by the owner. */
+  facebook: "https://www.facebook.com/share/1ZnMZPk5Xe/",
+  /** GitHub — jxdeveloper001, as supplied by the owner. */
+  github: "https://github.com/jxdeveloper001",
+  githubHandle: "jxdeveloper001",
 } as const;
 
 export const about = [
