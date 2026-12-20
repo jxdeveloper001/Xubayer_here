@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { GithubIcon } from "./icons";
+import Image from "next/image";
 import { projects } from "@/data/site";
 
 const GAP = 20;
@@ -62,7 +62,7 @@ export default function Projects() {
   }, [cardW]);
 
   return (
-    // Full-bleed like the original slider: the section breaks out of the
+    // Full-bleed like the Simplefolio slider: the section breaks out of the
     // narrow column to span the whole viewport (no background band — the
     // page background shows through behind the projects).
     <section
@@ -86,7 +86,7 @@ export default function Projects() {
               rel="noopener noreferrer"
               aria-hidden={i >= projects.length || undefined}
               tabIndex={i >= projects.length ? -1 : undefined}
-              aria-label={`Open ${project.name} on GitHub`}
+              aria-label={`Open ${project.name} live website`}
               draggable={false}
               className="block shrink-0"
               style={{ width: cardW }}
@@ -95,51 +95,15 @@ export default function Projects() {
                   white top highlight; image wrapper 10px radius with a soft
                   drop shadow. No hover effect on the template's cards. */}
               <span className="block rounded-[20px] bg-card p-6 shadow-[inset_0_3px_0_0_#fff]">
-                {/* Code-drawn project card: no screenshots were supplied,
-                    so each real GitHub repo gets a clean browser-style
-                    panel with its own name, description and stack. */}
-                <span className="relative flex aspect-[4/3] flex-col overflow-hidden rounded-[10px] bg-white text-left shadow-[0_10px_16px_-3px_rgba(0,0,0,0.25)]">
-                  <span className="flex items-center gap-1.5 border-b border-line px-4 py-3">
-                    <span className="h-2.5 w-2.5 rounded-full bg-[#e5e5e5]" />
-                    <span className="h-2.5 w-2.5 rounded-full bg-[#e5e5e5]" />
-                    <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: project.accent }} />
-                    <span className="ml-2 truncate text-[0.72rem] font-semibold text-muted">
-                      github.com/devxubs/{project.id}
-                    </span>
-                  </span>
-                  <span className="flex flex-1 flex-col px-5 py-4">
-                    <span className="flex items-center gap-3">
-                      <span
-                        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] text-[0.95rem] font-bold text-white"
-                        style={{ backgroundColor: project.accent }}
-                        aria-hidden="true"
-                      >
-                        {project.mark}
-                      </span>
-                      <span className="min-w-0">
-                        <span className="block truncate text-[1rem] font-bold leading-tight tracking-tight text-ink">
-                          {project.name}
-                        </span>
-                        <span className="block text-[0.76rem] font-semibold leading-tight text-muted">
-                          {project.category}
-                        </span>
-                      </span>
-                    </span>
-                    <span className="mt-3.5 line-clamp-3 text-[0.85rem] leading-relaxed text-muted">
-                      {project.description}
-                    </span>
-                    <span className="mt-auto flex flex-wrap items-center gap-1.5 pt-3">
-                      {project.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="rounded-full bg-card px-2.5 py-1 text-[0.72rem] font-semibold text-ink"
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                      <GithubIcon className="ml-auto h-4 w-4 text-ink" />
-                    </span>
-                  </span>
+                <span className="relative block aspect-[4/3] overflow-hidden rounded-[10px] bg-white shadow-[0_10px_16px_-3px_rgba(0,0,0,0.25)]">
+                  <Image
+                    src={project.image}
+                    alt={`${project.name} — live website screenshot`}
+                    fill
+                    sizes="(max-width: 640px) 84vw, 430px"
+                    draggable={false}
+                    className="object-cover object-top"
+                  />
                 </span>
               </span>
               <span className="mt-3 block text-center text-[1.15rem] font-bold leading-tight text-ink">

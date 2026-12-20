@@ -3,8 +3,8 @@
  *
  * Everything editable lives here: personal info, skills, projects,
  * education, career goals and services. Edit this file to update the site.
- * Content is Xubayer Ahmed's own supplied information, plus his real
- * public GitHub repositories (github.com/devxubs). Nothing is invented:
+ * Content is Xubayer Ahmed's own supplied information, plus the
+ * live projects supplied for the projects marquee. Nothing is invented:
  * no email or phone is listed because none was supplied.
  */
 
@@ -70,62 +70,50 @@ export type Project = {
   id: string;
   name: string;
   category: string;
-  description: string;
-  tags: string[];
+  image: string;
   url: string;
-  /** Code-drawn card visual (no screenshots were supplied). */
-  accent: string;
-  mark: string;
 };
 
 /**
- * Real public repositories from github.com/devxubs only.
- * Descriptions are the repositories' own GitHub / README descriptions.
+ * Projects shown in the animated projects marquee — desktop (PC)
+ * screenshots of each live website's home screen, linking to the
+ * live site. Exactly these five, as supplied by the owner.
  */
 export const projects: Project[] = [
   {
-    id: "Xubs-date-picker",
-    name: "Xubs Date Picker",
-    category: "React Component",
-    description:
-      "MUI-themed React date picker with single, range and month-year modes, presets and drag selection.",
-    tags: ["TypeScript", "React", "MUI"],
-    url: "https://github.com/devxubs/Xubs-date-picker",
-    accent: "#177245",
-    mark: "31",
+    id: "lifey",
+    name: "Lifey",
+    category: "Fashion E-commerce",
+    image: "/projects/lifey.jpg",
+    url: "https://lifey-fashion.vercel.app/#/",
   },
   {
-    id: "Xubs-color-picker",
-    name: "Xubs Color Picker",
-    category: "React Component",
-    description:
-      "Zero-dependency React color picker with 12 variants, hex/RGB/HSV/alpha, light/dark/auto themes.",
-    tags: ["TypeScript", "React"],
-    url: "https://github.com/devxubs/Xubs-color-picker",
-    accent: "#7c3aed",
-    mark: "#",
+    id: "jexave",
+    name: "Jexave",
+    category: "Expense Tracker",
+    image: "/projects/jexave.jpg",
+    url: "https://jexave.vercel.app/",
+  },
+  {
+    id: "daliya",
+    name: "Daliya",
+    category: "Grocery E-commerce",
+    image: "/projects/daliya.jpg",
+    url: "https://daliya-lake.vercel.app/",
+  },
+  {
+    id: "jinary",
+    name: "Jinary",
+    category: "Binary Translator",
+    image: "/projects/jinary.jpg",
+    url: "https://jinary.vercel.app/",
   },
   {
     id: "qr-toolkit",
     name: "QR Toolkit",
-    category: "Web Tool",
-    description:
-      "An all-in-one QR Code platform to create, customize, scan, validate, and manage QR codes securely — everything runs locally in the browser.",
-    tags: ["TypeScript", "QR Codes"],
-    url: "https://github.com/devxubs/qr-toolkit",
-    accent: "#111111",
-    mark: "QR",
-  },
-  {
-    id: "summit-kit",
-    name: "Summit Kit",
-    category: "Outdoor Kit Shop",
-    description:
-      "One-screen mountain outfitter hero with a scan-line try-on, fabric hotspots, close-up zoom, weather picker and bag drawer.",
-    tags: ["React", "TypeScript", "MUI"],
-    url: "https://github.com/devxubs/summit-kit",
-    accent: "#b45309",
-    mark: "▲",
+    category: "QR Code Tool",
+    image: "/projects/qr-toolkit.jpg",
+    url: "https://devxub-qr-toolkit.vercel.app/",
   },
 ];
 
